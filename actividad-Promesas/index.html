@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actividad Promesas - JavaScript</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Manejo de Promesas en JavaScript</h1>
+      <p>Abre la consola (F12 → Console). Esta actividad se evalúa principalmente por los mensajes y el flujo async.</p>
+    </header>
+
+    <section class="card">
+      <h2>1) Promesa con setTimeout (simula BD)</h2>
+      <p>
+        Debe imprimir mensajes tipo “Creando promesa”, “Registrando promesa”, “Esperando respuesta”
+        y luego la respuesta con un objeto Persona.  [oai_citation:3‡Manejo de Promesas en JavaScript.pdf](sediment://file_00000000072071f5b3bd4eec6e262b5f)
+      </p>
+      <div class="buttons">
+        <button id="btnBD">Ejecutar Promesa BD</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2) Promesa según segundos actuales</h2>
+      <p>
+        Resuelve o rechaza según: &gt;30 y par/impar, o ≤30 y par/impar.  [oai_citation:4‡Manejo de Promesas en JavaScript.pdf](sediment://file_00000000072071f5b3bd4eec6e262b5f)
+      </p>
+      <div class="buttons">
+        <button id="btnSegundos">Probar Promesa Segundos</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3) Promesa con proceso pesado</h2>
+      <p>
+        Ejecuta un cálculo pesado que enlentece el navegador por unos segundos y explica el delay observado.  [oai_citation:5‡Manejo de Promesas en JavaScript.pdf](sediment://file_00000000072071f5b3bd4eec6e262b5f)
+      </p>
+      <div class="buttons">
+        <button id="btnPesado">Ejecutar Proceso Pesado</button>
+      </div>
+      <p class="hint">
+        Consejo: si tu PC se congela demasiado, baja el número de iteraciones en <code>app.js</code>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Salida en pantalla (opcional)</h2>
+      <pre id="out" class="output">Mira la consola para ver el detalle…</pre>
+      <div class="buttons">
+        <button id="btnLimpiar" class="secondary">Limpiar salida</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
